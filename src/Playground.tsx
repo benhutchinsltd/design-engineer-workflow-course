@@ -1,33 +1,14 @@
-type BadgeProps = {
-  label: string
-  tone: "neutral" | "success" | "warning"
-}
-
-function Badge({ label, tone }: BadgeProps) {
-  const tones = {
-    neutral: "bg-gray-100 text-gray-800",
-    success: "bg-green-100 text-green-800",
-    warning: "bg-yellow-100 text-yellow-800",
-  }
-  return (
-    <span className={`rounded-full px-3 py-1 text-sm font-medium ${tones[tone]}`}>
-      {label}
-    </span>
-  )
-}
-
 export function Playground() {
   return (
     <div className="p-6">
-      <h1 className="text-2xl font-bold">Playground</h1>
-      <p>Hello from React.</p>
-      <div className="flex gap-2">
-        <Badge label="Finished" tone="success" />
-        <Badge label="Due soon" tone="warning" />
-        <Badge label="Draft" tone="neutral" />
-        <Badge label="Done" tone="success" />
-        </div>
+      <h1 className="text-2xl font-bold">Tokens</h1>
+      <div className="mt-4 flex flex-wrap gap-2">
+        <div className="rounded-lg bg-primary p-4 text-primary-foreground">Primary</div>
+        <div className="rounded-lg bg-secondary p-4 text-secondary-foreground">Secondary</div>
+        <div className="rounded-lg bg-destructive p-4 text-white">Destructive</div>
+        <div className="rounded-lg bg-success p-4 text-success-foreground">Success</div>
+        <div className="rounded-lg border bg-card p-4 text-card-foreground">Card</div>
+      </div>
     </div>
   )
 }
-
