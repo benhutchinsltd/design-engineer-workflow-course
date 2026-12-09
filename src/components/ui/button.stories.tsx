@@ -4,7 +4,7 @@ import { Button } from './button';
 
 const meta = {
   component: Button,
-  tags: ['ai-generated'],
+  tags: ['ai-generated', 'autodocs'],
   args: { children: 'Button', onClick: fn() },
 } satisfies Meta<typeof Button>;
 

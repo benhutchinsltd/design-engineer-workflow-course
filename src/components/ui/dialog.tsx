@@ -7,6 +7,11 @@ import { cn } from "cn"
 import { Button } from "@/components/ui/button"
 import { XIcon } from "lucide-react"
 
+/**
+ * A modal window that appears over the page and blocks interaction with the rest of it.
+ * Compose with `DialogTrigger` and `DialogContent`, plus `DialogHeader`,
+ * `DialogTitle` and `DialogDescription` inside the content.
+ */
 function Dialog({ ...props }: DialogPrimitive.Root.Props) {
   return <DialogPrimitive.Root data-slot="dialog" {...props} />
 }

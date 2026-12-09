@@ -3,7 +3,7 @@ import { Label } from './label';
 
 const meta = {
   component: Label,
-  tags: ['ai-generated'],
+  tags: ['ai-generated', 'autodocs'],
   args: { children: 'Email' },
 } satisfies Meta<typeof Label>;
 

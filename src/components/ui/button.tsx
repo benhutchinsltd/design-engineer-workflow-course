@@ -41,6 +41,10 @@ const buttonVariants = cva(
   }
 )
 
+/**
+ * Triggers an action, such as submitting a form or opening a dialog.
+ * Use `variant` to set its emphasis and `size` to set its dimensions.
+ */
 function Button({
   className,
   variant = "default",

@@ -26,6 +26,10 @@ const badgeVariants = cva(
   }
 )
 
+/**
+ * A small label for statuses, counts or categories.
+ * Use `render` to show it as another element, such as a link.
+ */
 function Badge({
   className,
   variant = "default",

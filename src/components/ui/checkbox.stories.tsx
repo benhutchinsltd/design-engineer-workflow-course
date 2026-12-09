@@ -5,7 +5,7 @@ import { Label } from './label';
 
 const meta = {
   component: Checkbox,
-  tags: ['ai-generated'],
+  tags: ['ai-generated', 'autodocs'],
   render: (args) => (
     <div className="flex items-center gap-2">
       <Checkbox id="terms" {...args} />

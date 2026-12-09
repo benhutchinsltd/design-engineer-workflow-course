@@ -4,7 +4,7 @@ import { Badge } from './badge';
 
 const meta = {
   component: Badge,
-  tags: ['ai-generated'],
+  tags: ['ai-generated', 'autodocs'],
   args: { children: 'Badge' },
 } satisfies Meta<typeof Badge>;
 

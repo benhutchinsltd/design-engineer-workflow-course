@@ -2,6 +2,10 @@ import { Tabs as TabsPrimitive } from "@base-ui/react/tabs"
 import { cva, type VariantProps } from "class-variance-authority"
 import { cn } from "cn"
 
+/**
+ * Switches between related panels of content, one at a time.
+ * Compose with `TabsList`, `TabsTrigger` and `TabsContent`, matching each trigger and panel by `value`.
+ */
 function Tabs({
   className,
   orientation = "horizontal",

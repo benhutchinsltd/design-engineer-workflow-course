@@ -1,6 +1,10 @@
 import * as React from "react"
 import { cn } from "cn"
 
+/**
+ * A text label for a form control.
+ * Connect it to the control with `htmlFor` and the control's `id`.
+ */
 function Label({ className, ...props }: React.ComponentProps<"label">) {
   return (
     <label

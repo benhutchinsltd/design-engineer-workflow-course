@@ -12,7 +12,7 @@ import {
 
 const meta = {
   component: Dialog,
-  tags: ['ai-generated'],
+  tags: ['ai-generated', 'autodocs'],
   render: (args) => (
     <Dialog {...args}>
       <DialogTrigger render={<Button variant="outline" />}>Open dialog</DialogTrigger>
@@ -41,4 +41,5 @@ export const Default: Story = {
   },
 };
 
-export const Open: Story = { args: { defaultOpen: true } };
+// Starts open, so its modal backdrop would cover the whole Docs page
+export const Open: Story = { args: { defaultOpen: true }, tags: ['!autodocs'] };

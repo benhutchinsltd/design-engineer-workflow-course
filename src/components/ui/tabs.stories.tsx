@@ -4,7 +4,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from './tabs';
 
 const meta = {
   component: Tabs,
-  tags: ['ai-generated'],
+  tags: ['ai-generated', 'autodocs'],
   args: { defaultValue: 'account' },
   render: (args) => (
     <Tabs {...args}>

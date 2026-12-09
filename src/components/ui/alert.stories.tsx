@@ -5,7 +5,7 @@ import { Alert, AlertDescription, AlertTitle } from './alert';
 
 const meta = {
   component: Alert,
-  tags: ['ai-generated'],
+  tags: ['ai-generated', 'autodocs'],
 } satisfies Meta<typeof Alert>;
 
 export default meta;

@@ -1,6 +1,11 @@
 import * as React from "react"
 import { cn } from "cn"
 
+/**
+ * A container that groups related content and actions.
+ * Compose with `CardHeader`, `CardTitle`, `CardDescription`, `CardAction`,
+ * `CardContent` and `CardFooter`. Set `size="sm"` for tighter spacing.
+ */
 function Card({
   className,
   size = "default",

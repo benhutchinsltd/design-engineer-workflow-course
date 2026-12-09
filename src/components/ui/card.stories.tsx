@@ -12,7 +12,7 @@ import {
 
 const meta = {
   component: Card,
-  tags: ['ai-generated'],
+  tags: ['ai-generated', 'autodocs'],
   decorators: [(Story) => <div className="max-w-sm"><Story /></div>],
 } satisfies Meta<typeof Card>;
 

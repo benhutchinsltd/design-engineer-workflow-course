@@ -2,6 +2,10 @@ import * as React from "react"
 import { Input as InputPrimitive } from "@base-ui/react/input"
 import { cn } from "cn"
 
+/**
+ * A single-line text field for entering data such as names, emails or passwords.
+ * Pair it with a `Label` for an accessible name.
+ */
 function Input({ className, type, ...props }: React.ComponentProps<"input">) {
   return (
     <InputPrimitive

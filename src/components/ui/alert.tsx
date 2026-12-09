@@ -18,6 +18,10 @@ const alertVariants = cva(
   }
 )
 
+/**
+ * A message that draws attention to important information.
+ * Compose with `AlertTitle`, `AlertDescription` and an optional leading icon.
+ */
 function Alert({
   className,
   variant,

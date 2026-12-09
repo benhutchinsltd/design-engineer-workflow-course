@@ -5,7 +5,7 @@ import { Label } from './label';
 
 const meta = {
   component: Input,
-  tags: ['ai-generated'],
+  tags: ['ai-generated', 'autodocs'],
   args: { type: 'email', placeholder: 'name@example.com' },
   render: (args) => (
     <div className="grid max-w-sm gap-3">
