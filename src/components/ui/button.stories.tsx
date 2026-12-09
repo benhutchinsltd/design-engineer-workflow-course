@@ -34,13 +34,13 @@ export const Disabled: Story = {
   },
 };
 
-// The success variant uses the custom `--success` token (#16a34a in light mode).
+// The success variant uses the custom `--success` token (#15803d in light mode).
 // Fails if index.css (Tailwind + theme tokens) did not load in the preview.
 export const CssCheck: Story = {
   args: { variant: 'success', children: 'Saved' },
   globals: { theme: 'light' },
   play: async ({ canvas }) => {
     const button = canvas.getByRole('button', { name: 'Saved' });
-    await expect(getComputedStyle(button).backgroundColor).toBe('rgb(22, 163, 74)');
+    await expect(getComputedStyle(button).backgroundColor).toBe('rgb(21, 128, 61)');
   },
 };

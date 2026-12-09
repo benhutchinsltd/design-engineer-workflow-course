@@ -11,6 +11,8 @@ export default definePreview({
     withThemeByClassName({ themes: { light: '', dark: 'dark' }, defaultTheme: 'light' }),
   ],
   parameters: {
+    // Fail story tests on axe accessibility violations (e.g. colour contrast)
+    a11y: { test: 'error' },
     controls: {
       matchers: {
        color: /(background|color)$/i,
